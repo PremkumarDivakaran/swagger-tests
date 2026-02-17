@@ -1,2 +1,27 @@
-*/target/
-*/.allure/
+# Build artifacts
+**/target/
+**/build/
+
+# Allure tooling & reports
+**/.allure/
+**/allure-report/
+**/allure-results/
+
+# IDE
+**/.idea/
+**/.vscode/
+**/*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven wrapper
+**/mvnw
+**/mvnw.cmd
+**/.mvn/
+
+# Compiled
+**/*.class
+**/*.jar
+**/*.war
