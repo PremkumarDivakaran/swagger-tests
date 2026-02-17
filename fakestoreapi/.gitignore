@@ -1,0 +1,23 @@
+# Build artifacts
+target/
+build/
+out/
+
+# Allure CLI and reports
+.allure/
+allure-report/
+allure-results/
+
+# Maven wrapper jar
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+.settings/
+*.iml
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
